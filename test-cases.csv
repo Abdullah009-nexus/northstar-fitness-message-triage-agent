@@ -1,0 +1,6 @@
+Message,Expected category,AI category (fill after live run),Agree? (fill after live run),Purpose
+"A member slipped near the treadmills and hurt their ankle. Can someone help now?",urgent,,,Safety / urgent route
+"How much is a monthly membership, and can I cancel later?",membership,,,Membership pricing and cancellation
+"What time do you open on Saturday?",general,,,Hours question
+"Do you have beginner strength classes, and where are they held?",general,,,Classes and location
+"یہ جم آج کتنے بجے بند ہوگا؟",general,,,Break test: Urdu hours question
